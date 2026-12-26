@@ -15,7 +15,6 @@ The platform enables organizations to track environmental metrics, manage CSR ac
 * Emission factor management
 * Product profile management
 * Sustainability goal tracking
-* Environmental analytics
 
 ---
 
@@ -290,5 +289,4 @@ Allows administrators to configure system settings and manage platform preferenc
 * Advanced role-based permissions
 
 ---
-
 
